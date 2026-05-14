@@ -1,0 +1,11 @@
+Project meeting about new website launch.
+
+John: timeline is too aggressive, maybe 2 weeks delay needed
+Anna: budget is already tight, no room for extra dev hours
+Peter: we can outsource part of frontend work
+
+Discussion about AWS infra, Tom will handle setup
+Need to prepare demo for stakeholders next Friday
+
+Big concern: dependencies on external vendor API
+Follow-up meeting needed
